@@ -1,1 +1,15 @@
-{"name":"Meu Cofrinho 2027","short_name":"Cofrinho","start_url":"./","display":"standalone","background_color":"#10271f","theme_color":"#123d30","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "Cofry",
+  "short_name": "Cofry",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#160b24",
+  "theme_color": "#820ad1",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
